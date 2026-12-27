@@ -1,0 +1,132 @@
+{
+  "@@locale": "en",
+  "appTitle": "Sayartii",
+  "home": "Home",
+  "applicationCenter": "Application Center",
+  "myInfo": "My Info",
+  "applicationCenterTitle": "Application Center",
+  "myTools": "My Tools :",
+  "predictedIssues": "Predicted issues",
+  "liveData": "Live data",
+  "troubleScan": "Trouble scan",
+  "inDepthCheck": "In-depth check",
+  "troubleScanningTitle": "Trouble Scanning",
+  "scanDtcCodes": "Scan DTC codes",
+  "clearDtcCodes": "Clear dtc Codes",
+  "dtcDetected": "{count} Dtc detected",
+  "@dtcDetected": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noDtcDetected": "0 detected",
+  "activatePairedDevice": "Activate Paired Device",
+  "drivingData": "Driving data",
+  "currentSpeed": "Current speed",
+  "realTimeSpeed": "Real-time speed according to OBD data",
+  "engineRpm": "Engine RPM",
+  "realTimeRpm": "Real-time engine RPM according to OBD data",
+  "notAvailable": "N/A",
+  "carName": "Car Name",
+  "startPrediction": "Start prediction",
+  "aboutUs": "About us",
+  "logOut": "Log Out",
+  "areYouSureLogOut": "Are you sure you want to log out?",
+  "continueBtn": "Continue",
+  "backBtn": "Back",
+  "changeLanguage": "Change Language",
+  "obdLiveData": "OBD Live Data",
+  "predictedCodesTitle": "Predicted Codes",
+  "noIssuesDetected": "No issues detected",
+  "connectToDevice": "Connect to device",
+  "currentSpeedLabel": "Current speed",
+  "engineRpmLabel": "Engine RPM",
+  "engineCoolantLabel": "Engine coolant temp",
+  "fuelTrimLabel": "Short term fuel bank1",
+  "engineLoadLabel": "Engine load",
+  "throttleLabel": "Throttle position",
+  "airIntakeLabel": "Air intake temp",
+  "timingAdvanceLabel": "Timing advance",
+  "inDepthCheckTitle": "In-Depth Check",
+  "inDepthCheckSoon": "This feature is coming soon!",
+  "aboutUsTitle": "About Sayartii",
+  "aboutUsDesc": "Sayartii is an AI-powered car diagnostic app that connects to your vehicle via OBD-II and helps you detect and predict issues before they become serious problems.",
+  "vehicleLabel": "Vehicle",
+  "userName": "User",
+  "premiumMembership": "Premium Membership",
+  "connected": "Connected",
+  "disconnected": "Disconnected",
+  "liveDataStream": "Live Data Stream",
+  "aboutSayartii": "About Sayartii",
+  "connectivity": "Connectivity",
+  "bluetoothOffPrompt": "Bluetooth is off. Would you like to enable it to connect to your car?",
+  "yes": "Yes",
+  "disconnect": "Disconnect",
+  "searchBluetooth": "Search Bluetooth Devices",
+  "connecting": "Connecting...",
+  "notConnected": "Not Connected",
+  "mileage": "MILEAGE",
+  "totalDistance": "Total Distance",
+  "avgFuel": "AVG FUEL",
+  "estimatedConsumption": "Estimated Consumption",
+  "loginTab": "Login",
+  "signUpTab": "Sign Up",
+  "welcomeBack": "Welcome back! Sign in to continue",
+  "createAccountSub": "Create your account to get started",
+  "fullName": "Full Name",
+  "vehicleModel": "Vehicle Model",
+  "modelYear": "Model Year",
+  "emailAddress": "Email Address",
+  "password": "Password",
+  "forgotPassword": "Forgot password?",
+  "loginBtn": "Login",
+  "createAccountBtn": "Create Account",
+  "noAccount": "Don't have an account? ",
+  "alreadyAccount": "Already have an account? ",
+  "nameRequired": "Name is required",
+  "enterValidEmail": "Enter a valid email",
+  "minSixChars": "Min 6 characters",
+  "loginFailed": "Login failed. Please check your credentials.",
+  "registrationFailed": "Registration failed. Please try again.",
+  "accountCreated": "Account created! Please log in.",
+  "nearbyMechanics": "Nearby Mechanics",
+  "locationsNearby": "{count} locations nearby",
+  "@locationsNearby": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "yourLocation": "Your Location",
+  "mechanic": "Mechanic",
+  "partsStore": "Parts Store",
+  "viewOnMap": "View on Map",
+  "gettingLocation": "Getting your location…",
+  "locationError": "Could not get your location. Make sure GPS is on.",
+  "tryAgain": "Try Again",
+  "mAway": "{distance} m away",
+  "@mAway": {
+    "placeholders": {
+      "distance": {
+        "type": "int"
+      }
+    }
+  },
+  "kmAway": "{distance} km away",
+  "@kmAway": {
+    "placeholders": {
+      "distance": {
+        "type": "String"
+      }
+    }
+  },
+  "verifiedLocation": "Verified Location",
+  "demoLocation": "Demo Location",
+  "searchThisArea": "Search this area",
+  "checkMoreSensors": "Check more sensor data",
+  "readingLiveData": "Reading real-time live data...",
+  "swipeForSensorData": "Swipe for sensor data"
+}

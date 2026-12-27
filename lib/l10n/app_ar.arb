@@ -1,0 +1,132 @@
+{
+  "@@locale": "ar",
+  "appTitle": "سيارتي",
+  "home": "الرئيسية",
+  "applicationCenter": "أدوات الفحص",
+  "myInfo": "حسابي",
+  "applicationCenterTitle": "أدوات التشخيص",
+  "myTools": "أدواتي :",
+  "predictedIssues": "التنبؤ بالأعطال",
+  "liveData": "قراءة الحساسات",
+  "troubleScan": "فحص الأعطال",
+  "inDepthCheck": "فحص شامل",
+  "troubleScanningTitle": "فحص الأعطال السريع",
+  "scanDtcCodes": "ابدأ الفحص",
+  "clearDtcCodes": "مسح الأعطال",
+  "dtcDetected": "تم رصد {count} أعطال",
+  "@dtcDetected": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noDtcDetected": "لا توجد أعطال مسجلة",
+  "activatePairedDevice": "الاتصال بوحدة الـ OBD",
+  "drivingData": "بيانات القيادة",
+  "currentSpeed": "السرعة الحالية",
+  "realTimeSpeed": "السرعة الفعلية من حاسوب السيارة",
+  "engineRpm": "عدد لفات المحرك (RPM)",
+  "realTimeRpm": "قراءة الـ RPM المباشرة من المحرك",
+  "notAvailable": "غير متاح",
+  "carName": "طراز المركبة",
+  "startPrediction": "تفعيل التنبؤ الذكي",
+  "aboutUs": "عن التطبيق",
+  "logOut": "تسجيل الخروج",
+  "areYouSureLogOut": "هل تود تأكيد تسجيل الخروج؟",
+  "continueBtn": "استمرار",
+  "backBtn": "رجوع",
+  "changeLanguage": "تغيير اللغة",
+  "obdLiveData": "البيانات الحية للحساسات",
+  "predictedCodesTitle": "الأعطال المتوقعة",
+  "noIssuesDetected": "لم يتم رصد أي أعطال",
+  "connectToDevice": "الرجاء الاتصال بقطعة الـ OBD",
+  "currentSpeedLabel": "السرعة الحالية",
+  "engineRpmLabel": "لفة/دقيقة (RPM)",
+  "engineCoolantLabel": "حرارة سائل التبريد",
+  "fuelTrimLabel": "موازنة الوقود (Fuel Trim)",
+  "engineLoadLabel": "حِمل المحرك (Load)",
+  "throttleLabel": "دعسة البنزين (Throttle)",
+  "airIntakeLabel": "حرارة هواء السحب (Intake)",
+  "timingAdvanceLabel": "توقيت الإشعال (Timing)",
+  "inDepthCheckTitle": "الفحص الشامل",
+  "inDepthCheckSoon": "قريباً في التحديثات القادمة!",
+  "aboutUsTitle": "عن سيارتي",
+  "aboutUsDesc": "سيارتي هو تطبيق تشخيص سيارات احترافي مدعوم بالذكاء الاصطناعي، يتصل بسيارتك عبر منفذ OBD-II ويساعدك على اكتشاف الأعطال والتنبؤ بها بدقة قبل تفاقمها.",
+  "vehicleLabel": "المركبة",
+  "userName": "المستخدم",
+  "premiumMembership": "النسخة الاحترافية (Pro)",
+  "connected": "متصل",
+  "disconnected": "غير متصل",
+  "liveDataStream": "مراقبة الحساسات المباشرة",
+  "aboutSayartii": "عن سيارتي",
+  "connectivity": "الاتصال",
+  "bluetoothOffPrompt": "البلوتوث غير مفعل. الرجاء تشغيله للتمكن من الاتصال بقطعة الـ OBD.",
+  "yes": "تفعيل",
+  "disconnect": "قطع الاتصال",
+  "searchBluetooth": "البحث عن أجهزة OBD",
+  "connecting": "جارٍ الاتصال...",
+  "notConnected": "غير متصل",
+  "mileage": "المسافة المقطوعة",
+  "totalDistance": "إجمالي المسافة",
+  "avgFuel": "متوسط استهلاك الوقود",
+  "estimatedConsumption": "الاستهلاك التقديري",
+  "loginTab": "تسجيل الدخول",
+  "signUpTab": "حساب جديد",
+  "welcomeBack": "مرحباً بك! قم بتسجيل الدخول للمتابعة",
+  "createAccountSub": "قم بإنشاء حسابك الجديد للبدء",
+  "fullName": "الاسم بالكامل",
+  "vehicleModel": "نوع وموديل السيارة",
+  "modelYear": "سنة الصنع",
+  "emailAddress": "البريد الإلكتروني",
+  "password": "كلمة المرور",
+  "forgotPassword": "نسيت كلمة المرور؟",
+  "loginBtn": "دخول",
+  "createAccountBtn": "إنشاء حساب",
+  "noAccount": "ليس لديك حساب؟ ",
+  "alreadyAccount": "لديك حساب بالفعل؟ ",
+  "nameRequired": "يجب إدخال الاسم",
+  "enterValidEmail": "أدخل بريد إلكتروني صحيح",
+  "minSixChars": "يجب ألا تقل عن 6 أحرف",
+  "loginFailed": "فشل تسجيل الدخول. يرجى التأكد من صحة البيانات.",
+  "registrationFailed": "فشل إنشاء الحساب. يرجى المحاولة لاحقاً.",
+  "accountCreated": "تم إنشاء الحساب بنجاح! يمكنك تسجيل الدخول الآن.",
+  "nearbyMechanics": "الورش القريبة",
+  "locationsNearby": "{count} أماكن قريبة",
+  "@locationsNearby": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "yourLocation": "موقعك",
+  "mechanic": "ورشة",
+  "partsStore": "قطع غيار",
+  "viewOnMap": "عرض على الخريطة",
+  "gettingLocation": "جاري تحديد موقعك...",
+  "locationError": "تعذر تحديد الموقع. تأكد من تفعيل الـ GPS.",
+  "tryAgain": "حاول مرة أخرى",
+  "mAway": "{distance} متر",
+  "@mAway": {
+    "placeholders": {
+      "distance": {
+        "type": "int"
+      }
+    }
+  },
+  "kmAway": "{distance} كم",
+  "@kmAway": {
+    "placeholders": {
+      "distance": {
+        "type": "String"
+      }
+    }
+  },
+  "verifiedLocation": "موقع موثق",
+  "demoLocation": "موقع تجريبي",
+  "searchThisArea": "البحث في هذه المنطقة",
+  "checkMoreSensors": "تحقق من المزيد من الحساسات",
+  "readingLiveData": "جاري قراءة الحساسات مباشرة...",
+  "swipeForSensorData": "اسحب لعرض بيانات الحساسات"
+}

@@ -1,0 +1,90 @@
+# ==============================================================================
+# Environment & Secrets
+# ==============================================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# ==============================================================================
+# Logs & Temp Files
+# ==============================================================================
+*.log
+*.swp
+*.swo
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================================================================
+# .NET / ASP.NET Core
+# ==============================================================================
+bin/
+obj/
+*.user
+*.suo
+*.db
+*.db-shm
+*.db-wal
+*.mdf
+*.ldf
+
+# ==============================================================================
+# Python / Flask / ML
+# ==============================================================================
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.pkl
+*.h5
+*.onnx
+**/saved_models/*
+!**/saved_models/.gitkeep
+
+# ==============================================================================
+# Flutter / Dart / Mobile
+# ==============================================================================
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+app.*.symbols
+app.*.map.json
+*.class
+migrate_working_dir/
+
+# Android / Gradle
+.gradle/
+**/android/build/
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+local.properties
+
+# ==============================================================================
+# IDE & Editors
+# ==============================================================================
+.vs/
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+.atom/
+.history/
+.build/
+.buildlog/
+.svn/
+.swiftpm/
