@@ -119,3 +119,5 @@ flutter run
 ```
 
 *(Configure the API endpoints in `lib/constants.dart` to target your local or hosted servers.)*
+---
+**Co-author:** Remon
